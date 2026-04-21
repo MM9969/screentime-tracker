@@ -1,0 +1,12 @@
+{
+  "name": "screentime-tracker",
+  "version": "1.0.0",
+  "description": "轻量手机使用追踪服务 - iPhone快捷指令 → 服务器 → Claude",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
